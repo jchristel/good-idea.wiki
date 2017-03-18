@@ -4,7 +4,7 @@
 
 Quite often our documentation describes the outcome / solution to a particular challenge but not why we chose that particular solution over another. We also tend to not record the constraints present at that point in time influencing the decision making process. 
 
-When trying to understand decisions made in the past one has multiple options available:
+When trying to understand decisions made in the past as a team member new to a job or as a project review team one has multiple options available:
 
 ### Email  
 
