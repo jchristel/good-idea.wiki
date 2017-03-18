@@ -22,5 +22,20 @@ This project is an attempt to record and visualise decisions made during all sta
 ## Visualization
 
 Visualiztion is meant to show decisions made / events occurred over the lifetime of a project in a hierarchical structure so it is easy to:
-* determine historical context
-* relation ship to other events 
+
+* Determine historical context: When was a decision made? What where the constraints at the time?
+* Identify outcome: What was decided to be the best action to take
+* See the relation ship to other events: What knock on effects did this have. What other items where influencing this decision
+* Find out who was involved. 
+* Search for particular events relating to objects in our documentation: Why do we have a setback of 7m on level 2?
+
+
+## Recording
+
+Recording what we do on a day to day basis is not something we are particular good at. Most often it is considered  as a chore rather than something of value.
+
+There for a recording solution must be:
+* Very, very easy to use
+* Minimal user input with maximal recorded output
+* Provide direct feedback via visualisation to user 
+* Available on many platforms: phone, desktop, offline ...
