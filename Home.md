@@ -18,3 +18,9 @@ The make up of a project team very often changes over the lifetime of a project.
 ## A solution
 
 This project is an attempt to record and visualise decisions made during all stages of a project. 
+
+## Visualization
+
+Visualiztion is meant to show decisions made / events occurred over the lifetime of a project in a hierarchical structure so it is easy to:
+* determine historical context
+* relation ship to other events 
