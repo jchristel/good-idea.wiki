@@ -9,7 +9,7 @@ When trying to understand decisions made in the past as a team member new to a j
 ### Email  
 
 Our main mean of information exchange today is email. Whilst this is a very fast and flexible way to exchange information it is also unstructured which makes it difficult finding email's relating to a particular topic.
-Current filing solutions rely on content indexing to search a project email folder. This requires the user to the right question to ask to get the answer one is after which is not that easy...
+Current filing solutions rely on content indexing to search a project email folder. This requires the team member to ask the right question to get the answer one is after. Which is not that easy...
 
 ### People
 
